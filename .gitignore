@@ -1,2 +1,40 @@
+# Temporary, swap, and backup files
+*.swp
+*~
+*.save
+.~lock.*
+
+# ==========================================
+# Node.js / Application
+# ==========================================
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 .env
+.env.production
+.env.local
+
+# ==========================================
+# Terraform / Infrastructure
+# ==========================================
+# Hide the massive provider plugin binaries
+.terraform/
+
+# Hide the local state files (These contain sensitive infra mappings)
+*.tfstate
+*.tfstate.backup
+
+# Hide crash logs and variables files containing sensitive passwords/keys
+*.tfvars
+*.tfvars.json
+crash.log
+.terraform.lock.hcl
+
+# ==========================================
+# Operating System & IDEs
+# ==========================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
